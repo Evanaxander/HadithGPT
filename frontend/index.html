@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Knowledge Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="islamic-pattern-bg"></div>
+    <div class="ambient-glow"></div>
+
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-ornament top">
+                <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,10 Q50,0 100,10 Q150,20 200,10" stroke="#c5a059" stroke-width="1" fill="none" opacity="0.6"/>
+                    <circle cx="100" cy="10" r="3" fill="#c5a059" opacity="0.8"/>
+                    <circle cx="50"  cy="5"  r="2" fill="#c5a059" opacity="0.5"/>
+                    <circle cx="150" cy="15" r="2" fill="#c5a059" opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="bismillah">﷽</div>
+            <h1>Islamic Knowledge Assistant</h1>
+            <p class="tagline">Authentic RAG-powered Guidance from Primary Sources</p>
+
+            <div class="source-grid">
+                <span>Sahih Bukhari</span>
+                <span>Sahih Muslim</span>
+                <span>Sunan Abu Dawud</span>
+                <span>Sunan al-Nasa'i</span>
+                <span>Sunan Ibn Majah</span>
+                <span>Muwatta Malik</span>
+                <span>The Holy Quran</span>
+                <span>Sunan Darimi</span>
+                <span>Authentic Sources</span>
+            </div>
+
+            <div class="header-ornament bottom">
+                <svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,10 Q50,20 100,10 Q150,0 200,10" stroke="#c5a059" stroke-width="1" fill="none" opacity="0.6"/>
+                    <circle cx="100" cy="10" r="3" fill="#c5a059" opacity="0.8"/>
+                    <circle cx="50"  cy="15" r="2" fill="#c5a059" opacity="0.5"/>
+                    <circle cx="150" cy="5"  r="2" fill="#c5a059" opacity="0.5"/>
+                </svg>
+            </div>
+        </header>
+
+        <div id="chat-window" class="chat-window">
+            <div class="message bot-message">
+                <div class="msg-icon">🌙</div>
+                <div class="msg-content">
+                    <p>Assalamu Alaikum wa Rahmatullahi wa Barakatuh.</p>
+                    <p>I am your assistant for authentic Islamic knowledge, powered by primary Islamic texts. Ask me about fiqh, hadith, Quran, Islamic history, or any religious question.</p>
+                    <p class="msg-note">All answers are sourced strictly from authentic Islamic literature.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Ask your Islamic question..." autofocus autocomplete="off">
+                <button id="send-btn" title="Send">
+                    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                </button>
+                <button id="voice-btn" title="Voice Input">
+                    <svg viewBox="0 0 24 24" width="18" height="18">
+                        <path fill="currentColor" d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                        <path fill="currentColor" d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                    </svg>
+                </button>
+            </div>
+            <p class="disclaimer">Answers sourced from authentic Islamic texts only. For major decisions, consult a qualified scholar.</p>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

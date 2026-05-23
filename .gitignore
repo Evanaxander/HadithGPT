@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.env
+backend/data/pdfs/
+# Uncomment below ONLY if using Render paid disk (otherwise commit these):
+# backend/data/index.pkl
+# backend/data/chunks.pkl
+.DS_Store
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.idea/
+.vscode/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
